@@ -52,6 +52,6 @@ jobs:
       - name: Build and push
         # Pinned to a commit like the other actions; the action itself uses
         # docker/* actions by major tag.
-        uses: pinax-network/.github/actions/docker-build@9d2df6251fe1a06f9643689be951652686003e9f # main, 2026-11-13
+        uses: pinax-network/.github/actions/docker-build@50f5547ff6dd07036e224f33921fc374c56c8992 # docker-build/v0.1.0
         with:
           push: ${{ github.event_name != 'pull_request' }}
